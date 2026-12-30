@@ -36,7 +36,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=3000&color=00F7FF&center=true&vCenter=true&width=500&lines=Building+RexiPay;Flutter+Developer;Design+Meets+Code;Fintech+Innovator" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=3000&color=00F7FF&center=true&vCenter=true&width=500&lines=Building+Pay9ra;Flutter+Developer;Design+Meets+Code;Fintech+Innovator" />
 
 </div>
 
