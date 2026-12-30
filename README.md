@@ -60,7 +60,7 @@
 
 - 📱 Mobile/Web Developer  
 - 🎨 UI/UX Designer  
-- 💳 Building **RexiPay (Fintech App)**  
+- 💳 Building **Pay9ra (Fintech App)**  
 - ⚡ I build clean, scalable and user-focused apps  
 
 ---
@@ -99,7 +99,7 @@
 
 ## 🚀 Featured Project
 
-### 💳 RexiPay
+### 💳 Pay9ra 
 
 A fintech app focused on seamless crypto → Naira transactions, offline payments, and modern UI experience.
 
