@@ -42,14 +42,9 @@
 
 ---
 
-<div align="center">
+<!-- 💻 ANIMATED CODING GIF -->
 
-<p>
-  <!-- 💻 NEW CODING GIF -->
-  <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="250" />
-</p>
-
-</div>
+[![Coding Animation](./coding.gif)](https://github.com/Mheek-frosh)
 
 ---
 
@@ -143,6 +138,6 @@ A fintech app focused on seamless crypto → Naira transactions, offline payment
 
 <div align="center">
 
- Always building. Always improving.
+Always building. Always improving.
 
 </div>
